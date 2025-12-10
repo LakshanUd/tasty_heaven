@@ -1,0 +1,186 @@
+#conDiv1
+{
+    padding: 3%;
+    background-color: #333;
+    text-align: center;
+    color: white;
+}
+
+#conDiv1 h2
+{
+    font-size: 1.9vh;
+    margin-top: 1vh;
+    font-weight: normal;
+}
+
+/* Package Details Section */
+.package-details {
+    padding: 40px;
+    text-align: center;
+}
+
+.package-details h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.package-details p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Premium Section */
+.premium {
+    padding: 40px;
+    text-align: center;
+}
+
+.plans :first-child
+{
+    transform: scale(1);
+    transition: transform 0.5s ease;
+}
+.plans :first-child:hover
+{
+    transform: scale(1.02);
+}
+.plans :last-child
+{
+    transform: scale(1);
+    transition: transform 0.5s ease;
+}
+.plans :last-child:hover
+{
+    transform: scale(1.02);
+}
+
+.premium h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.premium p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Plans Styling */
+.plans {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.plan {
+    width: calc(50% - 40px);
+	min-height: 500px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    margin: 20px;
+    text-align: center;
+    border-radius: 8px;
+	box-sizing: border-box;
+}
+
+
+.plan h4 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.details-btn {
+    padding: 10px 15px;
+    background-color: #059212;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    min-width: 125px;
+}
+
+.details-btn:hover {
+    background-color: #046b0e;
+}
+
+.plan-details {
+    display: none; /* Hidden initially */
+    margin-top: 20px;
+}
+
+.plan-details h4 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.plan-details ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.plan-details ul li {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    transition: transform 3s ease;
+}
+
+.plan-details button {
+    padding: 10px 15px;
+    background-color: #059212;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.plan-details button:hover {
+    background-color: #046b0e;    
+}
+
+.plan.free-plan {
+    background-color: #ffffff;
+}
+.plan.free-plan h4 {
+    padding-top: 50px;
+}
+
+.plan.premium-plan {
+    background-color: #333;
+    color: white;
+}
+
+.plan.premium-plan h4 {
+    padding-top: 50px;
+    color: white;
+}
+
+.plan.premium-plan .details-btn {
+    background-color: white;
+    color: #333;
+}
+
+.plan.premium-plan .details-btn:hover {
+    background-color: #ccc;
+}
+
+.plan.premium-plan .plan-details h4,
+.plan.premium-plan .plan-details ul li,
+.plan.premium-plan .plan-details span {
+    color: white;
+}
+
+.plan.premium-plan .plan-details button {
+    background-color: white;
+    color: #333;
+}
+
+.plan.premium-plan .plan-details button:hover {
+    background-color: #ccc;
+}
+
+

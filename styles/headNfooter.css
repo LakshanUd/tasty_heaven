@@ -1,0 +1,226 @@
+/*
+	#059212
+	#EEFFEB
+
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+
+header {
+    background-color: #EEFFEB;
+	padding: 1vh 0vh;
+}
+
+.headersection {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    margin-left: auto;
+    margin-right: auto;
+}
+.logo {
+    height: 10vh;
+    cursor: pointer;
+	margin-right: 8vh;
+}
+
+.buttonsection
+{
+	margin-left: 8vh;
+}
+
+ul {
+	list-style-type: none;
+    display: flex;
+    align-items: center;
+}
+
+ul li {
+	font-family: 'poppins';
+    display: inline-block;
+    transform: scale(1);
+    transition: transform 0.2s ease;
+}
+
+ul li:hover
+{    
+    transform: scale(1.1);
+}
+
+ul li a {
+    text-decoration: none;
+    color: #434343;
+    font-size: 2.2vh;
+    font-weight: bold;
+    padding: 1rem;
+
+}
+
+ul li a:hover {
+    color: #059212;
+    text-decoration: underline;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+}
+
+button {
+    font-size: 1.9vh;
+    font-family: 'poppins';
+    padding: 1vh 2vh;
+    border-radius: 3px;
+    border: 1px solid #059212;
+    cursor: pointer;
+}
+
+#btn1 {
+    color: #059212;
+    background-color: #EEFFEB;
+	margin-right: 1vh;
+}
+
+#btn1:hover {
+    color: white;
+    background-color: #059212;
+}
+
+#btn2 {
+    color: white;
+    background-color: #059212;
+}
+
+#btn2:hover {
+    color: #059212;
+    background-color: #EEFFEB;
+}
+
+.profile {
+    margin-left: 1vh;
+    height: 3.5vh;
+    cursor: pointer;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.profile {
+    cursor: pointer;
+}
+
+.profile{
+	margin: auto;
+	cursor: pointer;
+}
+
+.header
+{
+	margin: auto;
+	display: flex;
+	align-items: center;
+	padding-right: 3vh;
+}
+
+
+
+
+
+footer
+{
+	background-color: #EEFFEB;
+	color: #2D2D2D;
+	font-family: 'poppins';
+}
+
+footer a
+{
+	color: #2D2D2D;
+}
+
+footer a:hover
+{
+	color: #059212;
+	
+}
+
+#footermain
+{
+	display: inline;
+	
+}
+
+
+
+#footermain {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    justify-content: center; 
+    width: 100%;
+    background-color: #EEFFEB; 
+    padding: 5vh 0;        
+}
+
+
+#imgdiv {
+    margin-bottom: 2vh;    
+}
+
+
+.flogo {
+    width: 20vh;           
+    height: auto;           
+}
+
+
+.fPara {
+    max-width: 800px;       
+    text-align: center;    
+    line-height: 1.6;       
+    color: #868686;            
+    margin-bottom: 2vh;   
+    padding: 0 2vh;   
+	font-size: 1.9vh;    
+}
+
+
+.fmenu {
+    list-style-type: none;  
+    display: flex;        
+    gap: 2vh;            
+    margin: 2vh 0vh;  
+    padding: 0;       
+}
+
+
+.fmenu a {
+	font-family: 'poppins';
+    text-decoration: none; 
+    color: #333;            
+    font-size: 1.9vh;     
+}
+
+.fmenu a:hover {
+    color: #059212; 
+	text-decoration: underline;
+}
+
+
+.bottomline
+{
+	text-align: center;
+	padding-top: 1%;
+	background-color: #059212;
+	height: 8vh;
+	color: white;
+	font-style: normal;
+	font-size: 1.9vh;
+}

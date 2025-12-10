@@ -1,0 +1,271 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.search-bar input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+
+.search-bar button {
+    padding: 8px 12px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Main Upload Section */
+.upload-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.upload-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.upload-section p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form-left,
+.form-right {
+    width: 45%;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input[type="text"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    resize: none;
+}
+
+textarea {
+    height: 80px;
+}
+
+/* File Upload Section */
+.file-type {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.file-upload {
+    border: 2px dashed #ccc;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+}
+
+/* Terms and Conditions */
+.form-agree {
+    margin-top: 20px;
+}
+
+.form-agree input {
+    margin-right: 10px;
+}
+
+/* Submit Button */
+.form-submit {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-submit button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.search-bar {
+    display: flex;
+}
+
+.search-bar input {
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+.search-bar button {
+    padding: 5px 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+}
+
+/* Banner Styling */
+.banner {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* About Section */
+.about {
+    padding: 40px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.about p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Content Section */
+.content {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    align-items: center;
+}
+
+.content .box {
+    width: 45%;
+}
+
+.content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 1rem;
+    color: #666;
+}
+
+.content button {
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+}
+
+.image-box {
+    width: 20%;
+    height: 100px;
+    background-color: #ccc;
+}
+
+/* Stats Section */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.stats div {
+    width: 20%;
+}
+
+.stats h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.stats p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* More Content */
+.more-content {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    align-items: center;
+}
+
+.more-content .box {
+    width: 45%;
+}
+
+.more-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.more-content p {
+    font-size: 1rem;
+    color: #666;
+}

@@ -1,0 +1,184 @@
+#head
+{
+    background-color: #333;
+    padding: 50px;
+    color: white;
+    text-align: center;
+}
+
+
+.signup-section {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.signup-section h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.terms {
+    margin-bottom: 15px;
+} 
+
+#register-btn {
+    font-size: large;
+    width: 100%;
+    padding: 10px;
+    background-color: #059212;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#register-btn:hover {
+    background-color: #08c51b;
+}
+
+.signup-section a {
+    color: #059212;
+    text-decoration: none;
+}
+
+.signup-section a:hover {
+    text-decoration: underline;
+}
+
+#register-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#add-btn {
+    font-size: large;
+    width: 100%;
+    padding: 10px;
+    background-color: #059212;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#add-btn:hover {
+    background-color: #08c51b;
+}
+
+#cancel-btn {
+    background-color: #EEFFEB;
+    color: #059212;   
+    border: solid 1px;    
+    font-size: large;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#cancel-btn:hover {    
+    background-color: #059212;
+    color: #fff;    
+}
+
+.signup-section h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+    font-size: 16px;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: #66afe9;
+}
+
+.validation-message {
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block;
+    color: gray; /* Default color */
+}
+
+/* Styles for valid inputs */
+input.valid,
+textarea.valid,
+select.valid {
+    border-color: green;
+}
+
+/* Styles for invalid inputs */
+input.error,
+textarea.error,
+select.error {
+    border-color: red;
+}
+
+/* Submit and Cancel Buttons */
+#add-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-btn:hover {
+    background-color: #45a049;
+}
+
+#cancel-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#cancel-btn:hover {
+    background-color: #da190b;
+}

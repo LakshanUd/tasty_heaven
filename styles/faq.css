@@ -1,0 +1,93 @@
+/* FAQ Page Styles */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Banner Styling */
+#conDiv1
+{
+    padding: 3%;
+    background-color: #333;
+    text-align: center;
+    color: white;
+}
+
+#conDiv1 h2
+{
+    font-size: 1.9vh;
+    margin-top: 1vh;
+    font-weight: normal;
+}
+
+/* FAQ Section */
+.faq-section {
+    max-width: 70%;
+    margin: 40px auto;
+    padding: 5% 20px 5% 20px;
+}
+
+.faq-section h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-container {
+    border-top: 1px solid #ddd;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.faq-item .question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.faq-item .question h2 {
+    font-size: 1.2em;
+    color: #333;
+}
+
+.faq-item .question .toggle-btn {
+    font-size: 4vh;
+    font-weight: bold;
+    color: #059212;
+    transition: transform 0.5s ease;
+}
+
+.faq-item .answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 1s ease;
+}
+
+.faq-item .answer p {
+    margin-top: 15px;
+    color: #5e5e5e;
+    line-height: 1.6;
+}
+
+
+.faq-item.active .answer {
+    max-height: 500px;
+    transition: max-height 1s ease;
+}
+
+.faq-item.active .question .toggle-btn {
+    transform: rotate(45deg);
+    color: #D11A2A;
+}

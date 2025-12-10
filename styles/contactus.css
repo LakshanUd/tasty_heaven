@@ -1,0 +1,169 @@
+s/*
+	#059212
+	#EEFFEB
+
+*/
+
+h1
+{
+    font-family: Arial, sans-serif;
+}
+
+
+.iconNtext > div 
+{
+    display: flex;
+    align-items: center;
+    margin-bottom: 5%;
+}
+.iconNtext img
+{
+    margin-right: 20px;
+    padding: 0.2%;
+    border: solid black 1px;
+    border-radius: 25%;
+    width:25px;
+}
+
+.inner h4
+{
+    color: rgb(81, 81, 81);
+}
+
+#conDiv1
+{
+    padding: 3%;
+    background-color: #333;
+    text-align: center;
+    color: white;
+}
+
+#conDiv1 h2
+{
+    font-size: 1.9vh;
+    margin-top: 1vh;
+    font-weight: normal;
+}
+
+#contactDiv2
+{
+    flex: 1 1 45%; /* Flex-grow, flex-shrink, flex-basis */
+    margin-right: 2%; /* Space between the two divs */
+    box-sizing: border-box;
+}
+
+#contactDiv2 h2
+{
+    margin-top: 5%;
+    margin-bottom: 5%;
+    color: rgb(81, 81, 81);
+}
+#contactDiv2 p
+{
+    width: 90%;
+    color: rgb(81, 81, 81);
+}
+
+#cMain
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 80%;
+}
+#cMain > div
+{
+    padding-right: 2%;
+}
+
+#cForm
+{
+    margin-top: 2%;
+}
+
+#map
+{
+    display:block; 
+    margin-left: auto; 
+    margin-right: auto;
+    margin-top: 2%;
+    margin-bottom: 3%;
+}
+
+label
+{
+
+    font-weight: bold;
+}
+
+input, textarea
+{
+    width: 500px;
+    margin-top: 8px;
+    padding-left: 20px;
+    font-size: large;
+    
+    border: 1px solid rgb(192, 192, 192);
+    border-radius: 5px;
+}
+
+input
+{    
+    height: 35px;
+}
+
+#formSubmit
+{
+    color: white;
+    background-color: #059212;
+    font-size: 2.2vh;
+    height: 45px;
+    cursor: pointer;
+    width: 500px;
+    border: none;
+}
+
+#formSubmit:hover
+{
+    background-color: white;
+    color: #059212;
+    border: solid 1px;
+}
+
+p
+{
+    margin: 5% 0%;
+}
+
+textarea
+{
+    width: 500px;
+    border-radius: 5px;
+    padding-left: 20px;
+    padding-top: 10px;
+    margin-top: 8px;
+    font-size: large;
+}
+
+
+/* Styles for the "tel" input field */
+input[type="tel"] {
+    border: 2px solid #ccc; /* Default border */
+    padding: 8px;
+    padding-left: 20px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="tel"].error {
+    border-color: red; /* Red border for invalid input */
+}
+
+input[type="tel"].valid {
+    border-color: green; /* Green border for valid input */
+}

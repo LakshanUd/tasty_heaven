@@ -1,0 +1,30 @@
+#conDiv1
+{
+    padding: 3%;
+    background-color: #333;
+    text-align: center;
+    color: white;
+}
+
+#conDiv1 h2
+{
+    font-size: 1.9vh;
+    margin-top: 1vh;
+    font-weight: normal;
+}
+
+section.buttons {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+section.buttons h2 {
+    margin-bottom: 20px;
+}
+
+section.buttons button
+{
+    width: 20vh;
+}
+
+
